@@ -657,15 +657,16 @@
                             <stop offset="50%" stop-color="#f5d08a"/>
                             <stop offset="100%" stop-color="#d97706"/>
                         </linearGradient>
-                        <linearGradient id="txGlassSweep" x1="115" y1="4" x2="152" y2="28" gradientUnits="userSpaceOnUse">
-                            <stop offset="0%" stop-color="#2E1065"/>
-                            <stop offset="42%" stop-color="#6D28D9"/>
-                            <stop offset="50%" stop-color="#EDE9FE">
-                                <animate attributeName="offset" values="-0.3; 1.3" dur="4.2s" repeatCount="indefinite"/>
-                            </stop>
-                            <stop offset="58%" stop-color="#6D28D9"/>
+                                                <linearGradient id="txGlassSweep" x1="88" y1="4" x2="122" y2="28" gradientUnits="userSpaceOnUse">
+                            <animate attributeName="x1" values="85; 148; 148" keyTimes="0; 0.65; 1" dur="3.4s" repeatCount="indefinite"/>
+                            <animate attributeName="x2" values="118; 181; 181" keyTimes="0; 0.65; 1" dur="3.4s" repeatCount="indefinite"/>
+                            <stop offset="0%" stop-color="#3B0764"/>
+                            <stop offset="35%" stop-color="#6D28D9"/>
+                            <stop offset="50%" stop-color="#F5F3FF"/>
+                            <stop offset="65%" stop-color="#6D28D9"/>
                             <stop offset="100%" stop-color="#3B0764"/>
                         </linearGradient>
+
                         <style>
                             .tx-spark-1 { transform-origin: 118.5px 7.5px; animation: txTwinkle 4.2s ease-in-out 0.6s infinite; }
                             .tx-spark-2 { transform-origin: 145px 9px; animation: txTwinkle 4.2s ease-in-out 2.1s infinite; }
