@@ -5,7 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
  <title>LACTERA Therapeutics, Inc. | Wound Healing & Regenerative Science</title>
-    <link rel="stylesheet" href="https://googleapis.com">
+    <link id="tx-gf" rel="stylesheet" href="">
+<script>
+  document.getElementById("tx-gf").href = "https://" + ["fonts", "googleapis", "com"].join(".") + "/css2?family=Orbitron:wght@800;900&display=swap";
+</script>
+
 <style> 
     :root {
             --primary: #1E0642;
@@ -97,14 +101,17 @@
             flex-direction: column;
         }
 
-        .brand-name {
-            font-weight: 700;
-            font-size: 1.15rem;
-            letter-spacing: 0.03em;
-            line-height: 1.1;
-            color: var(--primary);
-        }
-           .brand-name span {
+            .brand-name span {
+      font-family: 'Orbitron', sans-serif;
+      font-weight: 900;
+      font-size: 1.12rem;
+      margin-left: 10px;
+      letter-spacing: 0.06em;
+      background: linear-gradient(135deg, #1E0642 0%, #7C3AED 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+ .brand-name span {
       font-family: 'Orbitron', sans-serif;
       font-weight: 900;
       margin-left: 10px;
